@@ -6,7 +6,7 @@ services:
       - MONGO_INITDB_ROOT_USERNAME=${MongoDbOptions__Username}
       - MONGO_INITDB_ROOT_PASSWORD=${MongoDbOptions__Password}
     ports:
-      - "27017:27017"
+      - "27018:27017"
     volumes:
       - mongodb_data:/data/db
     networks:
